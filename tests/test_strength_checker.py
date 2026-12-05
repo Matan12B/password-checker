@@ -1,5 +1,6 @@
 from strength_checker import PasswordStrengthChecker
 
+
 def test_weak_password():
     checker = PasswordStrengthChecker("123456")
     assert checker.strength_check() <= 1
