@@ -1,7 +1,8 @@
 import zxcvbn
 
+
 class PasswordStrengthChecker:
-    strengths = {
+    strengths = { # noqa: RUF012
         0: "Very Weak",
         1: "Weak",
         2: "Fair",

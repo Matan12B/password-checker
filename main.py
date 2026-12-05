@@ -1,6 +1,7 @@
 
 from strength_checker import PasswordStrengthChecker
 
+
 def main():
     print("Password Strength Checker type q to exit")
     while True:
