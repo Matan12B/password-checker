@@ -10,4 +10,5 @@ class PasswordStrengthChecker:
     def __init__(self, password):
         self.password = password
     def strength_check(self):
-        return ""
+        return zxcvbn.zxcvbn(self.password)['score']
+
